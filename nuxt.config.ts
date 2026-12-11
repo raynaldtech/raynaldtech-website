@@ -60,7 +60,7 @@ export default defineNuxtConfig({
     autoI18n: false
   },
   robots: {
-    allow: ['/', '/about', 'services', '/contact', '/weddings'],
+    allow: ['/', '/about', '/services', '/contact', '/weddings'],
     //disallow: ['/admin'],
   },
   schemaOrg: {
